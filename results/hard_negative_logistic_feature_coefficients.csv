@@ -1,0 +1,7 @@
+feature,coefficient
+adamic_adar,5.6084285
+jaccard,0.6996142
+degree_gap,0.6298831
+mean_clustering,-0.48308548
+preferential_attachment,-0.66817486
+common_neighbors,-3.5128195
